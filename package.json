@@ -1,0 +1,24 @@
+{
+  "name": "tp4-dai",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/SantiagoHong/TP-04_DAI#readme",
+  "bugs": {
+    "url": "https://github.com/SantiagoHong/TP-04_DAI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SantiagoHong/TP-04_DAI.git"
+  },
+  "license": "ISC",
+  "author": "Santiago Hong y Santiago Choe",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
